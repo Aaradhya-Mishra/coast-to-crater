@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>Coast to Crater</title>
-<meta name="claude:search" content="Download page for Coast to Crater, a Windows open-world racing game with four cars, circuit races and an island to explore. Visitors get the game, follow three setup steps, see the cars and controls and find fixes for common problems. Dark asphalt and sandstone colours with large in-game pictures. Also called a game website or landing page.">
-<meta name="description" content="Coast to Crater is an open-world racing game for Windows. Download it, install it in one go and race four cars around an island.">
+<meta name="claude:search" content="Download page for Coast to Crater, a Windows open-world racing game with five cars, circuit races, a city and an island to explore. Visitors get the game, follow three setup steps, see the cars and controls and find fixes for common problems. Dark asphalt and sandstone colours with large in-game pictures. Also called a game website or landing page.">
+<meta name="description" content="Coast to Crater is an open-world racing game for Windows. Download it, install it in one go and race five cars around an island.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..125,400..800;1,100..125,400..800&display=swap">
 <style>
@@ -57,11 +57,15 @@ figure img{aspect-ratio:16/9;object-fit:cover}
 figcaption{padding-top:8px;font-weight:600;font-size:15px}
 .snd{background:var(--stone);color:var(--dark);min-height:48px;font-size:17px}
 .snd:hover{background:#f0cb92}
-.modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 40px;margin-bottom:36px;border-top:3px solid var(--dark);padding-top:18px}
+.modes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 40px;margin-bottom:36px;border-top:3px solid var(--dark);padding-top:18px}
 .modes div{display:block;padding:0;border:0}
 .modes dt{color:var(--dark);font:italic 800 20px/1.2 Archivo,Arial,sans-serif;font-stretch:120%;margin-bottom:6px}
 .rough{margin-top:32px}
+.roam{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px 72px}
+.roam h2{margin-bottom:20px}
+.maps{display:grid;gap:22px;align-content:start}
 .cars{background:var(--road2)}
+.garage figure:last-child{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;align-items:center}
 .garage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 32px}
 .garage img{aspect-ratio:24/13}
 .garage figcaption{display:grid;gap:4px;padding-top:14px;font-weight:400;font-size:16.5px}
@@ -88,7 +92,7 @@ code{overflow-wrap:anywhere}
 [hidden]{display:none!important}
 
 @media(max-width:820px){
- .setup,.two,.top,.modes{grid-template-columns:minmax(0,1fr)}
+ .setup,.two,.top,.roam{grid-template-columns:minmax(0,1fr)}.modes{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:820px){
  header{min-height:0}
@@ -97,7 +101,7 @@ code{overflow-wrap:anywhere}
  .pitch{margin:0;padding:12px 0 24px}
  nav{gap:0 14px;padding:8px 0;font-size:15px}
 }
-@media(max-width:620px){.shots,.garage,.fix>div{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.modes,.shots,.garage,.garage figure:last-child,.fix>div{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -109,7 +113,7 @@ code{overflow-wrap:anywhere}
   </nav>
   <div class="pitch">
     <h1>Coast to<br>Crater</h1>
-    <p>Race a circuit, chase medals or just drive an island of sea cliffs, jungle and snow. An open-world racing game for Windows, in early development.</p>
+    <p>Wreck your rivals on the circuit, or roam an island of sea cliffs, jungle, snow and city streets. An open-world racing game for Windows, in early development.</p>
     <a class="btn" id="get" href="#setup">See how to set it up</a>
     <p class="note" id="about">The download isn’t open yet. The first public build is being prepared.</p>
   </div>
@@ -120,6 +124,7 @@ code{overflow-wrap:anywhere}
   <div class="intro">
     <h2>From download to driving</h2>
     <p>One file sets everything up. It needs no administrator password.</p>
+    <p>Have an older version? Install this one over it, and your settings, Credits and cars stay. From then on, <b>Update</b> appears on the game’s home page when a new version is out.</p>
     <p id="sum" hidden>SHA-256, to check the installer:<br><code></code></p>
   </div>
   <ol class="route">
@@ -135,23 +140,44 @@ code{overflow-wrap:anywhere}
     <p>Races, medals and miles all pay Credits for new cars and paints. The rarer Embers come from goals such as your first win. Both are earned by playing, and nothing in the game costs real money.</p>
   </div>
   <dl class="modes">
-    <div><dt>Circuit races</dt><dd>Up to seven rivals at four levels, on the Valdebruma track below the mountains.</dd></div>
+    <div><dt>Circuit races</dt><dd>Up to seven rivals at four levels on the Valdebruma track. They use nitro, and a hard enough hit wrecks them.</dd></div>
+    <div><dt>Elimination</dt><dd>The last car is knocked out every 40 seconds, until one is left.</dd></div>
     <div><dt>Time trial, sprints and drift</dt><dd>Nine events with bronze, silver and gold medals.</dd></div>
-    <div><dt>Open World</dt><dd>Drive anywhere by day or night, and hunt for 12 speed signs and 8 big jumps.</dd></div>
+    <div><dt>Open World</dt><dd>Drive anywhere by day or night, in light traffic, and hunt for 12 speed signs and 8 big jumps.</dd></div>
   </dl>
   <div class="shots">
-    <figure><img src="race.jpg" width="1344" height="576" loading="lazy" alt="Cars on the starting grid under the Valdebruma gantry, beside the pit buildings"><figcaption>The start at Valdebruma</figcaption></figure>
-    <figure><img src="snow.jpg" width="960" height="540" loading="lazy" alt="A blue coupe on a mountain pass with snow banks and red cable cars overhead"><figcaption>The snow pass, under the cable lift</figcaption></figure>
+    <figure><img src="city.jpg" width="1400" height="601" loading="lazy" alt="Glass towers rising behind the red roofs and domed church of an old town"><figcaption>Glass towers beside the old town</figcaption></figure>
+    <figure><img src="old-town.jpg" width="960" height="540" loading="lazy" alt="The red V12 hypercar on a cobbled street between pink and cream houses"><figcaption>Cobbled streets in the old town</figcaption></figure>
+    <figure><img src="city-night.jpg" width="960" height="540" loading="lazy" alt="The car at a crossing at night, with street lamps and lit windows in the towers"><figcaption>Downtown at night</figcaption></figure>
     <figure><img src="jungle.jpg" width="960" height="540" loading="lazy" alt="The red V12 hypercar in front of an old stone temple in the jungle"><figcaption>The jungle temple</figcaption></figure>
-    <figure><img src="night.jpg" width="960" height="540" loading="lazy" alt="Headlights on a blossom-lined coast road under a starry sky"><figcaption>Blossom avenue at night</figcaption></figure>
+    <figure><img src="snow.jpg" width="960" height="540" loading="lazy" alt="A blue coupe on a mountain pass with snow banks and red cable cars overhead"><figcaption>The snow pass, under the cable lift</figcaption></figure>
+    <figure><img src="race.jpg" width="1344" height="576" loading="lazy" alt="Cars on the starting grid under the Valdebruma gantry, beside the pit buildings"><figcaption>The start at Valdebruma</figcaption></figure>
     <figure><img src="cafe.jpg" width="1400" height="788" loading="lazy" alt="The car knocking over flower pots outside a seaside café"><figcaption>Tables, signs and pots fall when you hit them</figcaption></figure>
   </div>
-  <p class="rough"><b>Still being built:</b> the city has streets but no buildings yet, street lamps are dim at night, and the canyon, farmland and volcano are rougher than the coast, jungle and snow.</p>
+  <p class="rough"><b>Still being built:</b> the canyon, farmland and volcano are rougher than the coast, city, jungle and snow.</p>
+</section>
+
+<section class="band roam" id="roam">
+  <div>
+    <h2>Roam your way</h2>
+    <dl>
+      <div><dt>Map</dt><dd>It sits at the bottom left. Click it or press Tab, then click anywhere to go there at once.</dd></div>
+      <div><dt>Route</dt><dd>Right-click a place on the map, then follow the purple line.</dd></div>
+      <div><dt>Nitro</dt><dd>Hold Left Ctrl, or LB on a gamepad.</dd></div>
+      <div><dt>Rewind</dt><dd>Hold B to take back up to 10 seconds.</dd></div>
+      <div><dt>Combos</dt><dd>Chain drifts, near misses, jumps and smashes for Credits. A crash loses the chain.</dd></div>
+      <div><dt>Photo mode</dt><dd>Press V, move the camera and press Space to save a picture.</dd></div>
+    </dl>
+  </div>
+  <div class="maps">
+    <figure><img src="map.jpg" width="960" height="540" loading="lazy" alt="The full island map with a purple route from the coast road to the farmland"><figcaption>The whole island, with a route set</figcaption></figure>
+    <figure><img src="route.jpg" width="960" height="540" loading="lazy" alt="Driving along the coast with the purple route line on the road and the small map at the bottom left"><figcaption>Following the line on the coast road</figcaption></figure>
+  </div>
 </section>
 
 <section class="band cars" id="cars">
   <div class="top">
-    <h2>Four cars to drive and race</h2>
+    <h2>Five cars to drive and race</h2>
     <div>
       <p>You start with the Notturna and 20,000 Credits, enough for the Kiri or the Ironjack straight away. Every car has a driver’s seat view with a working speed display.</p>
       <button class="btn snd" id="play" type="button" aria-pressed="false">Hear the V12</button>
@@ -163,6 +189,7 @@ code{overflow-wrap:anywhere}
     <figure><img src="kiri.jpg" width="1000" height="542" loading="lazy" alt="Blue widebody street coupe"><figcaption><h3>Tsurugane Kiri RS</h3><b>15,000 Credits</b><p>Street coupe with a turbo surge and extra steering lock. The one for drifting.</p></figcaption></figure>
     <figure><img src="ironjack.jpg" width="1000" height="542" loading="lazy" alt="Orange muscle car with a supercharger through the bonnet"><figcaption><h3>Stroud Ironjack 427</h3><b>18,000 Credits</b><p>Muscle car with enormous pull and soft body roll. Brake early.</p></figcaption></figure>
     <figure><img src="skare.jpg" width="1000" height="542" loading="lazy" alt="White and red rally hatchback from behind at night, with snowflake tail lights"><figcaption><h3>Fjellvik Skare R4</h3><b>24,000 Credits</b><p>Four-wheel-drive rally car. Turns on the handbrake, then claws its way out.</p></figcaption></figure>
+    <figure><img src="aphelion.jpg" width="1000" height="542" loading="lazy" alt="White electric hypercar on a city street between glass buildings"><figcaption><h3>Solvane Aphelion</h3><b>90,000 Credits</b><p>Electric hypercar with 1,496 PS and no gears to change. Instant, quiet shove from four motors.</p></figcaption></figure>
   </div>
 </section>
 
@@ -176,10 +203,15 @@ code{overflow-wrap:anywhere}
         <tr><th scope="row">Brake and reverse</th><td>S or Down</td><td>Left trigger</td></tr>
         <tr><th scope="row">Steer</th><td>A and D, or Left and Right</td><td>Left stick or d-pad</td></tr>
         <tr><th scope="row">Handbrake</th><td>Space</td><td>A</td></tr>
+        <tr><th scope="row">Nitro</th><td>Left Ctrl</td><td>LB</td></tr>
         <tr><th scope="row">Gear up, gear down</th><td>E, Q</td><td>B, X</td></tr>
         <tr><th scope="row">Automatic or manual gears</th><td>M</td><td>D-pad down</td></tr>
         <tr><th scope="row">Change camera</th><td>C</td><td>RB</td></tr>
         <tr><th scope="row">Back to the road</th><td>R</td><td>Y</td></tr>
+        <tr><th scope="row">Rewind</th><td>Hold B</td><td>Press left stick</td></tr>
+        <tr><th scope="row">Photo mode</th><td>V</td><td>Press right stick</td></tr>
+        <tr><th scope="row">Map</th><td>Tab</td><td>View</td></tr>
+        <tr><th scope="row">Set a route, on the map</th><td>Right-click or G</td><td>X</td></tr>
         <tr><th scope="row">Start an event, in its ring on the road</th><td>F</td><td>D-pad up</td></tr>
         <tr><th scope="row">Pause</th><td>P or Esc</td><td>Start</td></tr>
       </tbody>
@@ -192,8 +224,8 @@ code{overflow-wrap:anywhere}
       <div><dt>System</dt><dd>64-bit Windows 11. Windows 10 should work but hasn’t been tested.</dd></div>
       <div><dt>Free space</dt><dd>Keep 1.5 GB free while installing</dd></div>
       <div><dt>Graphics</dt><dd>OpenGL 4.6, with an up-to-date driver</dd></div>
-      <div><dt>Tested on</dt><dd>Intel Core i3-1115G4 with built-in Intel UHD graphics and 8 GB of memory. On the Smooth setting it averages 54 to 60 frames a second there at 1080p, with some late frames. Higher settings run slower on it.</dd></div>
-      <div><dt>Gamepad</dt><dd>Optional</dd></div>
+      <div><dt>Tested on</dt><dd>Intel Core i3-1115G4 with built-in Intel UHD graphics and 8 GB of memory. On the Smooth setting it averages 59 to 60 frames a second there at 1080p, with short dips. Higher settings run slower on it.</dd></div>
+      <div><dt>Gamepad</dt><dd>Optional. The buttons haven’t been tried on a real gamepad yet.</dd></div>
     </dl>
   </div>
 </section>
@@ -203,7 +235,7 @@ code{overflow-wrap:anywhere}
   <div>
     <section><h3>Windows blocks the installer with no Run anyway</h3><p>Smart App Control may be on, and it can block unsigned programs completely. Keep your protection on and wait for a signed version.</p></section>
     <section><h3>It closes straight away, or the screen stays black</h3><p>Install the latest graphics driver from Intel, AMD or NVIDIA and start the game again. If that doesn’t help, run the installer once more.</p></section>
-    <section><h3>It runs slowly</h3><p>Set quality to <b>Smooth</b> in the graphics settings. Close browsers and other heavy programs. On a laptop, plug in the charger.</p></section>
+    <section><h3>It runs slowly</h3><p>Set quality to <b>Smooth</b> in the graphics settings. Close browsers and other heavy programs. On a laptop, plug in the charger. The first drive after installing can freeze once for about a third of a second.</p></section>
     <section><h3>The car is stuck</h3><p>Press <b>R</b>, or <b>Y</b> on a gamepad, to go back to the road.</p></section>
     <section><h3>You want to remove it</h3><p>Close the game. Then find Coast to Crater under <b>Installed apps</b> in Windows Settings and choose <b>Uninstall</b>. Your settings are kept in case you come back.</p></section>
   </div>

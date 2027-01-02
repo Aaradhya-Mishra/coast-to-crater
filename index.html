@@ -2,13 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Coast to Crater</title>
-<meta name="claude:search" content="Download page for Coast to Crater, a Windows open-world racing game with five cars, circuit races, a city and an island to explore. Visitors get the game, follow three setup steps, see the cars and controls and find fixes for common problems. Dark asphalt and sandstone colours with large in-game pictures. Also called a game website or landing page.">
-<meta name="description" content="Coast to Crater is an open-world racing game for Windows. Download it, install it in one go and race five cars around an island.">
+<title>Firecoast</title>
+<meta name="claude:search" content="Download page for Firecoast, called Coast to Crater before, a Windows open-world racing game with five cars, circuit races, a city and an island to explore. Visitors get the game, follow three setup steps, check what their PC needs, report bugs, see the cars and controls and find fixes for common problems. Dark asphalt and sandstone colours with large in-game pictures. Also called a game website or landing page.">
+<meta name="description" content="Firecoast is a free open-world racing game for Windows. Download it, install it in one go and race five cars around an island.">
+<meta property="og:title" content="Firecoast">
+<meta property="og:description" content="A free open-world racing game for Windows. Wreck your rivals on the circuit, or roam an island of sea cliffs, jungle, canyon, snow and city.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aaradhya-mishra.github.io/coast-to-crater/">
+<meta property="og:image" content="https://aaradhya-mishra.github.io/coast-to-crater/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..125,400..800;1,100..125,400..800&display=swap">
 <style>
-:root{color-scheme:dark;--road:#14171b;--road2:#1f2429;--ink:#f4f3ef;--soft:#b9bec4;--red:#e2231a;--stone:#e3b878;--dark:#1b1610}
+:root{color-scheme:dark;--road:#14171b;--road2:#1f2429;--ink:#f4f3ef;--soft:#b9bec4;--fire:#ff6a1f;--stone:#e3b878;--dark:#1b1610}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px;scroll-behavior:smooth}
 body{margin:0;background:var(--road);color:var(--ink);font:16.5px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
@@ -28,10 +35,10 @@ nav{display:flex;flex-wrap:wrap;gap:4px 28px;padding:18px 0}
 nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}
 nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .pitch{margin:auto 0;padding:24px 0 64px;max-width:500px;display:grid;gap:22px;justify-items:start}
-h1{font-size:clamp(38px,5.4vw,70px);text-transform:uppercase;white-space:nowrap}
+h1{width:min(100%,500px)}
 .pitch p{font-size:18px}
-.btn{display:inline-flex;align-items:center;min-height:56px;padding:12px 26px;background:var(--red);color:#fff;font:italic 800 19px/1.2 Archivo,Arial,sans-serif;font-stretch:120%;text-decoration:none;border:0;border-radius:6px;cursor:pointer}
-.btn:hover{background:#c4170f}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:12px 26px;background:var(--fire);color:var(--dark);font:italic 800 19px/1.2 Archivo,Arial,sans-serif;font-stretch:120%;text-decoration:none;border:0;border-radius:6px;cursor:pointer}
+.btn:hover{background:#ff8a4a}
 .note{font-size:15px!important;color:#d9dcdf}
 
 .setup{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:32px 64px}
@@ -41,11 +48,15 @@ h1{font-size:clamp(38px,5.4vw,70px);text-transform:uppercase;white-space:nowrap}
 .route{position:relative;list-style:none;margin:0;padding:40px 0 0 44px;display:grid;gap:34px;counter-reset:s}
 .route::before,.route::after{content:"";position:absolute;pointer-events:none;border-style:solid;border-width:4px 0 0 4px}
 .route::before{inset:0;border-color:var(--ink);border-radius:30px 0 0 0}
-.route::after{inset:10px 0 0 10px;border-color:var(--red);border-radius:21px 0 0 0}
+.route::after{inset:10px 0 0 10px;border-color:var(--fire);border-radius:21px 0 0 0}
 .route li{display:grid;gap:6px}
 .route p{color:var(--soft)}
 .route b{color:var(--ink)}
+.route .warn{margin-top:8px;padding:14px 18px;background:var(--road2);border-radius:6px}
 
+.need{background:var(--road2)}
+.need h2{margin-bottom:20px}
+.need dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 72px}
 .game{background:var(--stone);color:var(--dark)}
 .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 64px;align-items:end;margin-bottom:36px}
 .top div{display:grid;gap:16px;justify-items:start}
@@ -63,7 +74,6 @@ figcaption{padding-top:8px;font-weight:600;font-size:15px}
 .rough{margin-top:32px}
 .roam{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px 72px}
 .roam h2{margin-bottom:20px}
-.nitro{margin-top:32px}
 .maps{display:grid;gap:22px;align-content:start}
 .cars{background:var(--road2)}
 .garage figure:last-child{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;align-items:center}
@@ -86,6 +96,8 @@ dt{color:var(--soft)}dd{margin:0}
 .fix{background:var(--road2)}
 .fix h2{margin-bottom:28px}
 .fix>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 72px}
+.fix .bugs{grid-column:1/-1;padding:24px 28px;background:var(--stone);color:var(--dark);border-radius:6px}
+.fix .bugs p{color:var(--dark)}
 .fix section{display:grid;gap:8px;align-content:start}
 .fix p{color:var(--soft)}
 footer{padding:36px max(5vw,16px,(100vw - 1240px)/2);color:var(--soft);font-size:15px;display:grid;gap:6px}
@@ -102,7 +114,7 @@ code{overflow-wrap:anywhere}
  .pitch{margin:0;padding:12px 0 24px}
  nav{gap:0 14px;padding:8px 0;font-size:15px}
 }
-@media(max-width:620px){.modes,.shots,.garage,.garage figure:last-child,.fix>div{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.need dl,.modes,.shots,.garage,.garage figure:last-child,.fix>div{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -110,11 +122,11 @@ code{overflow-wrap:anywhere}
 <header>
   <img src="blossom.jpg" width="1540" height="1080" alt="An orange muscle car driving along a coast road between pink blossom trees">
   <nav aria-label="Page">
-    <a href="#setup">Set it up</a><a href="#game">The game</a><a href="#cars">Cars</a><a href="#controls">Controls</a><a href="#help">Help</a>
+    <a href="#setup">Set it up</a><a href="#need">What you need</a><a href="#game">The game</a><a href="#cars">Cars</a><a href="#controls">Controls</a><a href="#help">Help</a><a href="#bugs">Report a bug</a>
   </nav>
   <div class="pitch">
-    <h1>Coast to<br>Crater</h1>
-    <p>Wreck your rivals on the circuit, or roam an island of sea cliffs, jungle, snow and city streets. An open-world racing game for Windows, in early development.</p>
+    <h1><img src="firecoast-logo.png" width="1100" height="285" alt="Firecoast"></h1>
+    <p>Wreck your rivals on the circuit, or roam an island of sea cliffs, jungle, canyon, snow and city streets. A free open-world racing game for Windows, in early development.</p>
     <a class="btn" id="get" href="#setup">See how to set it up</a>
     <p class="note" id="about">The download isn’t open yet. The first public build is being prepared.</p>
   </div>
@@ -125,14 +137,27 @@ code{overflow-wrap:anywhere}
   <div class="intro">
     <h2>From download to driving</h2>
     <p>One file sets everything up. It needs no administrator password.</p>
-    <p>Have an older version? Install this one over it, and your settings, Credits and cars stay. From then on, <b>Update</b> appears on the game’s home page when a new version is out.</p>
+    <p>Firecoast was called <b>Coast to Crater</b> up to version 0.9.1. If you have that, install this one over it. Your settings, Credits and cars stay.</p>
     <p id="sum" hidden>SHA-256, to check the installer:<br><code></code></p>
   </div>
   <ol class="route">
-    <li><h3>Download the installer</h3><p>Use the button at the top of this page. Only get the game from here.</p></li>
-    <li><h3>Open it</h3><p>Double-click <b>CoastToCrater-Setup.exe</b> and it installs by itself. The installer has no paid signing certificate, so Windows may say it protected your PC. If you got the file from this page, choose <b>More info</b>, then <b>Run anyway</b>.</p></li>
-    <li><h3>Press Play now</h3><p>Loading can take up to a minute on a small laptop. Pick a race or <b>Open World</b> and go. Next time, start the game from its desktop shortcut.</p></li>
+    <li><h3>Download the installer</h3><p>Use the button at the top of this page. The file is called <b>CoastToCrater-Setup.exe</b>, after the game’s old name.</p></li>
+    <li><h3>Open it</h3><p>Double-click the file and it installs by itself.</p>
+      <p class="warn"><b>“Windows protected your PC”</b> may appear, because the installer has no paid signing certificate. If you got the file from this page, choose <b>More info</b>, then <b>Run anyway</b>. If there is no Run anyway, see <a href="#help">Help</a>.</p></li>
+    <li><h3>Press Play now</h3><p>The first start can take a minute or two while the game gets ready. Later starts are much quicker. Pick a race or <b>Open World</b> and go. Next time, start the game from its desktop shortcut.</p></li>
   </ol>
+</section>
+
+<section class="band need" id="need">
+  <h2>What you need</h2>
+  <dl>
+    <div><dt>Windows</dt><dd>64-bit Windows 11. Windows 10 (version 1903 or later) should work but hasn’t been tested.</dd></div>
+    <div><dt>Graphics</dt><dd>A graphics card and driver with OpenGL 4.6. Built-in Intel UHD graphics ran it in our tests.</dd></div>
+    <div><dt>Memory and space</dt><dd>8 GB of memory, and 2.5 GB free while installing. The installed game takes about 0.9 GB.</dd></div>
+    <div><dt>Speed</dt><dd>On an Intel Core i3-1115G4 laptop with Intel UHD graphics, the <b>Smooth</b> setting usually runs at 50 to 60 frames a second at 1080p, with short dips. Higher settings run slower there. It hasn’t been tested on other PCs yet.</dd></div>
+    <div><dt>Gamepad</dt><dd>Optional. The buttons haven’t been tried on a real gamepad yet.</dd></div>
+    <div><dt>Internet</dt><dd>Only to download the game and look for updates. It’s single player, with no account.</dd></div>
+  </dl>
 </section>
 
 <section class="band game" id="game">
@@ -147,15 +172,15 @@ code{overflow-wrap:anywhere}
     <div><dt>Open World</dt><dd>Drive anywhere by day or night, in light traffic, and hunt for 12 speed signs and 8 big jumps.</dd></div>
   </dl>
   <div class="shots">
-    <figure><img src="city.jpg" width="1600" height="687" loading="lazy" alt="Glass towers above the red roofs of the old town, with the snowy mountain behind"><figcaption>Glass towers beside the old town</figcaption></figure>
-    <figure><img src="old-town.jpg" width="960" height="540" loading="lazy" alt="The red V12 hypercar on a cobbled street between pink and cream houses"><figcaption>Cobbled streets in the old town</figcaption></figure>
-    <figure><img src="city-night.jpg" width="1280" height="720" loading="lazy" alt="Towers with lit windows over the old town at night, with street lamps along the roads"><figcaption>The city at night</figcaption></figure>
+    <figure><img src="city.jpg" width="1600" height="687" loading="lazy" alt="Glass towers above the red roofs of the old town, beside a beach and a turquoise sea"><figcaption>The city and its old town, by the sea</figcaption></figure>
+    <figure><img src="canyon.jpg" width="1280" height="720" loading="lazy" alt="The red V12 hypercar on a dirt road, heading for a red rock arch"><figcaption>Through the arch in the canyon</figcaption></figure>
+    <figure><img src="wreck.jpg" width="1280" height="720" loading="lazy" alt="A wrecked dark red coupe pouring black smoke beside the pits as a red hypercar follows"><figcaption>A wrecked rival by the pits</figcaption></figure>
     <figure><img src="jungle.jpg" width="960" height="540" loading="lazy" alt="The red V12 hypercar in front of an old stone temple in the jungle"><figcaption>The jungle temple</figcaption></figure>
     <figure><img src="snow.jpg" width="960" height="540" loading="lazy" alt="A blue coupe on a mountain pass with snow banks and red cable cars overhead"><figcaption>The snow pass, under the cable lift</figcaption></figure>
-    <figure><img src="wreck.jpg" width="1040" height="585" loading="lazy" alt="The red V12 hypercar sliding on the grass at Valdebruma, with a wrecked green rival smoking by the pit wall"><figcaption>Racing on past a wrecked rival, smoking by the pits</figcaption></figure>
+    <figure><img src="city-night.jpg" width="1280" height="720" loading="lazy" alt="The red V12 hypercar on a cobbled street at night, under towers with lit windows"><figcaption>Old town streets at night</figcaption></figure>
     <figure><img src="cafe.jpg" width="1400" height="788" loading="lazy" alt="The car knocking over flower pots outside a seaside café"><figcaption>Tables, signs and pots fall when you hit them</figcaption></figure>
   </div>
-  <p class="rough"><b>Still being built:</b> the canyon, farmland and volcano are rougher than the coast, city, jungle and snow.</p>
+  <p class="rough"><b>Still being built:</b> the farmland and volcano are rougher than the rest of the island.</p>
 </section>
 
 <section class="band roam" id="roam">
@@ -169,11 +194,9 @@ code{overflow-wrap:anywhere}
       <div><dt>Combos</dt><dd>Chain drifts, near misses, jumps and smashes for Credits. A crash loses the chain.</dd></div>
       <div><dt>Photo mode</dt><dd>Press V, move the camera and press Space to save a picture.</dd></div>
     </dl>
-    <figure class="nitro"><img src="nitro.jpg" width="1280" height="720" loading="lazy" alt="Blue flames from the exhausts of the red V12 hypercar on the coast road"><figcaption>Nitro on the coast road</figcaption></figure>
   </div>
   <div class="maps">
     <figure><img src="map.jpg" width="1280" height="720" loading="lazy" alt="The full island map with a purple route from the coast road to the farmland"><figcaption>The whole island, with a route set</figcaption></figure>
-    <figure><img src="route.jpg" width="1280" height="720" loading="lazy" alt="Driving along the coast with the purple route line on the road and the small map at the bottom left"><figcaption>Following the line on the coast road</figcaption></figure>
   </div>
 </section>
 
@@ -220,33 +243,28 @@ code{overflow-wrap:anywhere}
     </table>
     <p class="note" style="margin-top:16px">You can change most of these in the game’s menu.</p>
   </div>
-  <div>
-    <h2>What you need</h2>
-    <dl>
-      <div><dt>System</dt><dd>64-bit Windows 11. Windows 10 should work but hasn’t been tested.</dd></div>
-      <div><dt>Free space</dt><dd>Keep 1.5 GB free while installing</dd></div>
-      <div><dt>Graphics</dt><dd>OpenGL 4.6, with an up-to-date driver</dd></div>
-      <div><dt>Tested on</dt><dd>Intel Core i3-1115G4 with built-in Intel UHD graphics and 8 GB of memory. On the Smooth setting it averages 59 to 60 frames a second there at 1080p, with short dips. Higher settings run slower on it.</dd></div>
-      <div><dt>Gamepad</dt><dd>Optional. The buttons haven’t been tried on a real gamepad yet.</dd></div>
-    </dl>
+  <div class="maps">
+    <figure><img src="nitro.jpg" width="1280" height="720" loading="lazy" alt="The red V12 hypercar using nitro on the coast road, beside a seaside café"><figcaption>Nitro on the coast road</figcaption></figure>
+    <figure><img src="route.jpg" width="1280" height="720" loading="lazy" alt="Driving along the coast with the purple route line on the road and the small map at the bottom left"><figcaption>Following the line on the coast road</figcaption></figure>
   </div>
 </section>
 
 <section class="band fix" id="help">
   <h2>If something goes wrong</h2>
   <div>
+    <section class="bugs" id="bugs"><h3>Found a bug?</h3><p>Report it on <a href="https://github.com/Aaradhya-Mishra/coast-to-crater/issues"><b>the game’s GitHub page</b></a>. Say what happened, where on the island you were, and which graphics card and quality setting you use. A screenshot helps. You need a free GitHub account, and everyone can read reports, so leave out anything private.</p></section>
     <section><h3>Windows blocks the installer with no Run anyway</h3><p>Smart App Control may be on, and it can block unsigned programs completely. Keep your protection on and wait for a signed version.</p></section>
-    <section><h3>It closes straight away, or the screen stays black</h3><p>Install the latest graphics driver from Intel, AMD or NVIDIA and start the game again. If that doesn’t help, run the installer once more.</p></section>
-    <section><h3>It runs slowly</h3><p>Set quality to <b>Smooth</b> in the graphics settings. Close browsers and other heavy programs. On a laptop, plug in the charger. The first drive after installing can freeze once for about a third of a second.</p></section>
+    <section><h3>It won’t start, or the screen stays black</h3><p>On the first start, give it two minutes. If that doesn’t help, install the latest graphics driver from Intel, AMD or NVIDIA and start the game again. If it still won’t start, run the installer once more.</p></section>
+    <section><h3>It runs slowly</h3><p>Set quality to <b>Smooth</b> in the graphics settings. Close browsers and other heavy programs. On a laptop, plug in the charger. The first time a race loads, it can pause for about 10 seconds.</p></section>
     <section><h3>The car is stuck</h3><p>Press <b>R</b>, or <b>Y</b> on a gamepad, to go back to the road.</p></section>
-    <section><h3>You want to remove it</h3><p>Close the game. Then find Coast to Crater under <b>Installed apps</b> in Windows Settings and choose <b>Uninstall</b>. Your settings are kept in case you come back.</p></section>
+    <section><h3>You want to remove it</h3><p>Close the game. Then find Firecoast under <b>Installed apps</b> in Windows Settings and choose <b>Uninstall</b>. Your settings and progress are kept in case you come back.</p></section>
   </div>
 </section>
 </main>
 
 <footer>
-  <p>Coast to Crater is an independent game. Its cars and places are fictional, and it is not connected to any car maker or other racing game.</p>
-  <p>Pictures are from the game in development.</p>
+  <p>Firecoast is an independent game. Its cars and places are fictional, and it is not connected to any car maker or other racing game.</p>
+  <p>Pictures are from the game in development. <a href="privacy.html">Privacy</a></p>
 </footer>
 
 <script>
